@@ -1,0 +1,42 @@
+{
+  "name": "@darksol/vault",
+  "version": "0.1.0",
+  "description": "Threat research playground — deploy exploits, AI-analyze, submit findings",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "keywords": [
+    "security",
+    "smart-contracts",
+    "ethereum",
+    "reasearch",
+    "exploit",
+    "foundry",
+    "anvil",
+    "ai",
+    "threat-analysis"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darks0l/vault.git"
+  }
+}
